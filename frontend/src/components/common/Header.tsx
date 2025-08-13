@@ -14,7 +14,7 @@ const Header: React.FC = () => {
         fontSize: '1.5rem',
         fontWeight: 'bold'
       }}>
-        🏇 競馬AI予想
+        KeibaVision - 堅実投資へ導く競馬AI
       </h1>
     </header>
   )
