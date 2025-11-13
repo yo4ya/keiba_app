@@ -7,7 +7,7 @@ import RaceList from './RaceList'
 const HomePage: React.FC = () => {
   const pageStyle: React.CSSProperties = {
     minHeight: '100vh',
-    backgroundColor: '#f5f5f5'
+    backgroundColor: 'transparent'
   }
 
   const mainStyle: React.CSSProperties = {

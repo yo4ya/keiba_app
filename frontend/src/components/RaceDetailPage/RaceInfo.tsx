@@ -7,20 +7,25 @@ interface RaceInfoProps {
 
 const RaceInfo: React.FC<RaceInfoProps> = ({ raceInfo }) => {
   const containerStyle: React.CSSProperties = {
-    padding: '1rem',
+    padding: '1.5rem',
     maxWidth: '600px',
     margin: '0 auto',
-    backgroundColor: 'white',
-    borderRadius: '8px',
-    boxShadow: '0 2px 4px rgba(0,0,0,0.1)',
-    marginBottom: '1rem'
+    background: 'rgba(255, 255, 255, 0.95)',
+    backdropFilter: 'blur(10px)',
+    borderRadius: '20px',
+    boxShadow: '0 8px 32px rgba(0, 0, 0, 0.1)',
+    marginBottom: '1.5rem',
+    border: '1px solid rgba(255, 255, 255, 0.3)'
   }
 
   const titleStyle: React.CSSProperties = {
-    fontSize: '1.3rem',
+    fontSize: '1.5rem',
     fontWeight: 'bold',
-    color: '#2c3e50',
-    marginBottom: '0.5rem'
+    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+    WebkitBackgroundClip: 'text',
+    WebkitTextFillColor: 'transparent',
+    backgroundClip: 'text',
+    marginBottom: '0.75rem'
   }
 
   const detailsStyle: React.CSSProperties = {

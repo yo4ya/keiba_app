@@ -10,7 +10,7 @@ const RaceDetailPage: React.FC = () => {
 
   const pageStyle: React.CSSProperties = {
     minHeight: '100vh',
-    backgroundColor: '#f5f5f5'
+    backgroundColor: 'transparent'
   }
 
   const mainStyle: React.CSSProperties = {

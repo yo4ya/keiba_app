@@ -4,20 +4,25 @@ import { mockProfitData } from '../../data/mockData'
 
 const ProfitChart: React.FC = () => {
   const containerStyle: React.CSSProperties = {
-    padding: '1rem',
+    padding: '1.5rem',
     maxWidth: '600px',
     margin: '0 auto',
-    backgroundColor: 'white',
-    borderRadius: '8px',
-    boxShadow: '0 2px 4px rgba(0,0,0,0.1)',
-    marginBottom: '1rem'
+    background: 'rgba(255, 255, 255, 0.95)',
+    backdropFilter: 'blur(10px)',
+    borderRadius: '20px',
+    boxShadow: '0 8px 32px rgba(0, 0, 0, 0.1)',
+    marginBottom: '1.5rem',
+    border: '1px solid rgba(255, 255, 255, 0.3)'
   }
 
   const titleStyle: React.CSSProperties = {
-    fontSize: '1.2rem',
+    fontSize: '1.4rem',
     fontWeight: 'bold',
-    marginBottom: '1rem',
-    color: '#2c3e50'
+    marginBottom: '1.2rem',
+    background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+    WebkitBackgroundClip: 'text',
+    WebkitTextFillColor: 'transparent',
+    backgroundClip: 'text'
   }
 
   const chartData = mockProfitData.map(data => ({
@@ -56,13 +61,19 @@ const ProfitChart: React.FC = () => {
               borderRadius: '4px'
             }}
           />
-          <Line 
-            type="monotone" 
-            dataKey="profit" 
-            stroke="#3498db" 
-            strokeWidth={2}
-            dot={{ fill: '#3498db', r: 4 }}
-            activeDot={{ r: 6 }}
+          <defs>
+            <linearGradient id="colorProfit" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stopColor="#667eea" />
+              <stop offset="100%" stopColor="#764ba2" />
+            </linearGradient>
+          </defs>
+          <Line
+            type="monotone"
+            dataKey="profit"
+            stroke="url(#colorProfit)"
+            strokeWidth={3}
+            dot={{ fill: '#667eea', r: 5, strokeWidth: 2, stroke: 'white' }}
+            activeDot={{ r: 8, fill: '#764ba2', strokeWidth: 2, stroke: 'white' }}
           />
         </LineChart>
       </ResponsiveContainer>
